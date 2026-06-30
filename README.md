@@ -4,6 +4,27 @@ _A reference across all 12 lessons, written for a TypeScript/JavaScript develope
 
 ---
 
+## Contents
+
+- [The throughline (read this first)](#the-throughline-read-this-first)
+- [Lesson 1 — How C# runs, types, variables](#lesson-1--how-c-runs-types-variables)
+- [Lesson 2 — Control flow, methods, parameters](#lesson-2--control-flow-methods-parameters)
+- [Lesson 3 — Classes, structs, value vs reference](#lesson-3--classes-structs-value-vs-reference)
+- [Lesson 4 — Properties, fields, access modifiers](#lesson-4--properties-fields-access-modifiers)
+- [Lesson 5 — Interfaces, inheritance, polymorphism](#lesson-5--interfaces-inheritance-polymorphism)
+- [Lesson 6 — Generics](#lesson-6--generics)
+- [Lesson 7 — Collections](#lesson-7--collections)
+- [Lesson 8 — LINQ](#lesson-8--linq)
+- [Lesson 9 — Delegates, lambdas, Func/Action, events](#lesson-9--delegates-lambdas-funcaction-events)
+- [Lesson 10 — async / await / Task](#lesson-10--async--await--task)
+- [Lesson 11 — Nullable reference types & error handling](#lesson-11--nullable-reference-types--error-handling)
+- [Lesson 12 — Records, pattern matching, switch expressions](#lesson-12--records-pattern-matching-switch-expressions)
+- [Compiler errors you met (and what they mean)](#compiler-errors-you-met-and-what-they-mean)
+- [The "fail-safe vs fail-loud" pairs (one principle)](#the-fail-safe-vs-fail-loud-pairs-one-principle)
+- [Naming & convention quick-reference](#naming--convention-quick-reference)
+
+---
+
 ## The throughline (read this first)
 
 Three ideas recur in every lesson, in different costumes:
